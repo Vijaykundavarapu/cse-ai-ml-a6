@@ -1,38 +1,32 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
   }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  
+  .category-container button,
+  .options button {
+    margin: 8px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #4cafef;
+    color: white;
+    cursor: pointer;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .category-container button:hover,
+  .options button:hover {
+    background: #2d8edf;
   }
-}
+  
+  .quiz-container {
+    margin-top: 20px;
+  }
+  
+  .timer {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: red;
+  }
+  
